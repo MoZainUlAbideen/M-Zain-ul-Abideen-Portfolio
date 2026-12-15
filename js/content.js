@@ -210,6 +210,16 @@ export const PODIUMS = [
       title: 'Experience',
       experience: [
         {
+          role: 'Computer Vision Engineer',
+          org: 'XABTA Digital · Islamabad, Pakistan',
+          when: 'Nov 2026 – Present',
+          points: [
+            'Built and maintained dataset curation, validation and quality-assurance workflows for computer vision and document understanding tasks.',
+            'Worked on production Document AI systems (OCR, document layout analysis, vision-language models); ran model evaluation, benchmarking and fine-tuning to select models for production.',
+            'Developed modular, production-ready AI services and inference APIs in Python and FastAPI; stack includes Docker, vLLM, NVIDIA Triton, CUDA, AWS (S3, SQS, ECR) and GCS.',
+          ],
+        },
+        {
           role: 'Machine Learning Engineer Intern',
           org: 'RISETech',
           when: 'Jun – Aug 2025',
