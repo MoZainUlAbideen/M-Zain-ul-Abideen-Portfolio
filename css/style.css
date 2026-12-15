@@ -112,7 +112,7 @@ kbd {
   color: var(--c);
   text-shadow: 0 0 16px color-mix(in srgb, var(--c) 60%, transparent);
 }
-.stat span { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-soft); }
+.stat span { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--c); text-shadow: 0 0 14px color-mix(in srgb, var(--c) 60%, transparent); }
 .stat--cyan { --c: #2de2ff; }
 .stat--blue { --c: #5b9bff; }
 .stat--gold { --c: #ffbf47; }
