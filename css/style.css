@@ -112,7 +112,7 @@ kbd {
   color: var(--c);
   text-shadow: 0 0 16px color-mix(in srgb, var(--c) 60%, transparent);
 }
-.stat span { font-size: clamp(16px, 4.5vw, 24px); font-weight: 800; letter-spacing: .03em; text-transform: uppercase; color: var(--c); text-shadow: 0 0 14px color-mix(in srgb, var(--c) 60%, transparent); text-align: center; line-height: 1.15; width: 100%; }
+.stat span { font-size: clamp(15px, 4vw, 20px); font-weight: 800; letter-spacing: .03em; text-transform: uppercase; color: var(--c); text-shadow: 0 0 14px color-mix(in srgb, var(--c) 60%, transparent); text-align: center; line-height: 1.15; width: 100%; }
 .stat--cyan { --c: #2de2ff; }
 .stat--blue { --c: #5b9bff; }
 .stat--gold { --c: #ffbf47; }
