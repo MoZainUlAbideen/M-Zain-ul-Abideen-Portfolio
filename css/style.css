@@ -101,7 +101,7 @@ kbd {
 }
 .stat {
   --c: #2de2ff;
-  display: grid; place-content: center; gap: 8px;
+  display: grid; place-content: center; gap: 4px;
   min-height: 86px; padding: 12px 8px;
   border-radius: 14px;
   background: linear-gradient(180deg, color-mix(in srgb, var(--c) 10%, rgba(10, 14, 40, .85)), rgba(10, 14, 40, .85));
@@ -112,7 +112,7 @@ kbd {
   color: var(--c);
   text-shadow: 0 0 16px color-mix(in srgb, var(--c) 60%, transparent);
 }
-.stat span { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--c); text-shadow: 0 0 14px color-mix(in srgb, var(--c) 60%, transparent); }
+.stat span { font-size: clamp(16px, 4.5vw, 24px); font-weight: 800; letter-spacing: .03em; text-transform: uppercase; color: var(--c); text-shadow: 0 0 14px color-mix(in srgb, var(--c) 60%, transparent); text-align: center; line-height: 1.15; width: 100%; }
 .stat--cyan { --c: #2de2ff; }
 .stat--blue { --c: #5b9bff; }
 .stat--gold { --c: #ffbf47; }
@@ -685,7 +685,7 @@ kbd {
   .stats { gap: 8px; margin-bottom: 8px; }
   .stat { min-height: 0; padding: 8px 6px !important; gap: 4px !important; }
   .stat strong { font-size: 20px !important; }
-  .stat span { font-size: 10px !important; }
+  .stat span { font-size: 16px !important; text-align: center !important; width: 100% !important; }
   .toolkit { margin-bottom: 12px; padding: 10px; }
   .toolkit__title { margin-bottom: 8px; }
   .touch-note { margin-top: 10px; }
